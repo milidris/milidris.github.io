@@ -141,3 +141,15 @@
     banner.hidden = false;
   }
 })();
+
+// Liens externes, PDF et zip : ouverture dans un nouvel onglet
+document.addEventListener("click", function (e) {
+  var a = e.target.closest && e.target.closest("a[href]");
+  if (!a || !/^(https?|file):$/.test(a.protocol)) return;
+  var externe = a.host !== location.host;
+  var fichier = /\.(pdf|zip)$/i.test(a.pathname);
+  if (externe || fichier) {
+    a.target = "_blank";
+    a.rel = "noopener";
+  }
+}, true);
