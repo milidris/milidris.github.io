@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Fira+Code&display=swap');
+
+
+/*-- scss:defaults --*/
+
+/* --- Variables --- */
+$primary: #006666;
+$secondary: #C2A869;
+$tertiary: #C2A869;
+$text-color: #E6E9ED;
+$background-color: #1A1D21;
+$secondary-background-color: #23272C;
+$code-background-color: #2B3035;
+
+$border-radius: 0.3rem;
+$font-family-base: 'Inter', sans-serif;
+$font-family-code: 'Fira Code', monospace;
+
+$spacing: 1.5rem;
+
+/* Body-only link colors (navbar unaffected) */
+$body-link: #66b2b2;
+$body-link-hover: #008080;
+
+/* --- Shortcuts --- */
+.center-small {
+  text-align: center;
+  font-size: 0.85em;
+}
+
+/* --- Général --- */
+body {
+  font-family: $font-family-base;
+  font-weight: 400;
+  color: $text-color;
+  background-color: $background-color;
+  line-height: 1.6;
+}
+
+/* --- Titres --- */
+h1, h2, h3, h4 {
+  color: $primary;
+  margin-bottom: $spacing;
+}
+
+h1 { font-size: 2.25rem; }
+h2 { font-size: 1.75rem; }
+h3 { font-size: 1.5rem; }
+
+main.content a:not(.btn) {
+  color: $body-link;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  text-decoration-thickness: 1px;
+}
+
+main.content a:not(.btn):hover {
+  color: $body-link-hover;
+}
+
+/* --- Boutons doi --- */
+.btn-doi {
+  background-color: #FAB608 !important;
+  border-color: #FAB608 !important;
+  border-radius: $border-radius;
+}
+
+/* --- Boutons hal --- */
+.btn-hal {
+  background-color: #3373ab !important;
+  border-color: #3373ab !important;
+  border-radius: $border-radius;
+  font-weight: 600;
+}
+
+/* --- Boutons arxiv --- */
+.btn-arxiv {
+  background-color: #c34242 !important;
+  border-color: #c34242 !important;
+  border-radius: $border-radius;
+}
+
+/* --- Boutons code --- */
+.btn-code {
+  background-color: #d0d7de !important;
+  border-color: #d0d7de !important;
+  border-radius: $border-radius;
+}
+
+/* --- Boutons principaux --- */
+.btn-primary {
+  background-color: $primary;
+  border-color: $primary;
+  border-radius: $border-radius;
+}
+
+/* --- Boutons secondaires --- */
+.btn-secondary {
+  background-color: $secondary;
+  border-color: $secondary;
+  border-radius: $border-radius;
+}
+
+/* --- Cartes & Sections --- */
+.card, .section {
+  background-color: $secondary-background-color;
+  border-radius: $border-radius;
+  padding: $spacing;
+  margin-bottom: $spacing;
+}
+
+/* --- Code --- */
+/* Code */
+code, pre code {
+  font-family: $font-family-code;
+  background-color: $code-background-color;
+  color: #cccccc; /* texte code sombre */
+  padding: 0.25rem 0.4rem;
+  border-radius: $border-radius;
+  font-size: 0.90rem;
+}
+
+/* Highlight.js / Pandoc classes for syntax highlighting */
+pre code .hljs-comment,
+pre code .sourceCode .co {
+  color: #999999;
+}
+
+pre code .hljs-keyword,
+pre code .sourceCode .kw {
+  color: #ff9da4;
+}
+
+pre code .hljs-function,
+pre code .sourceCode .fu {
+  color: #f2777a;
+}
+
+pre code .hljs-number,
+pre code .sourceCode .dv {
+  color: #f99157;
+}
+
+pre code .hljs-string,
+pre code .sourceCode .st {
+  color: #99cc99;
+}
+
+pre code .hljs-type,
+pre code .sourceCode .dt {
+  color: #66cccc;
+}
+
+body, .page, .content {
+  background-color: $background-color !important;
+  color: $text-color !important;
+}
+.bg-dark {
+  background-color: $background-color !important;
+  color: $text-color !important;
+}
+
+/* Trestles About divider — dark */
+@media (min-width: 992px) {
+  body.quarto-dark .quarto-about-trestles .about-contents {
+    border-left: 1px solid #a2a2a2 !important; /* set your dark color */
+  }
+}
+
+
+/* Bold text color override */
+strong, b {
+  color: #D4AA3A;
+}
+
+/* Italics text color override */
+em {
+  color: #a2a2a2;
+}

@@ -1,31 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://marouaneilidrissi.com/teaching.html</loc>
-    <lastmod>2025-08-30T15:56:42.479Z</lastmod>
+    <loc>https://marouaneilidrissi.com/fr/teaching.html</loc>
+    <lastmod>2026-12-08T20:07:42.000Z</lastmod>
   </url>
   <url>
-    <loc>https://marouaneilidrissi.com/students.html</loc>
-    <lastmod>2025-08-30T16:11:06.483Z</lastmod>
+    <loc>https://marouaneilidrissi.com/fr/students.html</loc>
+    <lastmod>2026-12-08T20:07:42.000Z</lastmod>
   </url>
   <url>
-    <loc>https://marouaneilidrissi.com/pubs.html</loc>
-    <lastmod>2025-09-24T12:31:48.262Z</lastmod>
+    <loc>https://marouaneilidrissi.com/fr/research.html</loc>
+    <lastmod>2026-12-20T14:31:50.000Z</lastmod>
   </url>
   <url>
-    <loc>https://marouaneilidrissi.com/index.html</loc>
-    <lastmod>2026-03-05T15:52:34.057Z</lastmod>
+    <loc>https://marouaneilidrissi.com/fr/index.html</loc>
+    <lastmod>2026-12-09T18:23:48.000Z</lastmod>
   </url>
   <url>
-    <loc>https://marouaneilidrissi.com/projects.html</loc>
-    <lastmod>2025-08-30T15:55:55.515Z</lastmod>
+    <loc>https://marouaneilidrissi.com/fr/cv.html</loc>
+    <lastmod>2026-12-08T20:07:42.000Z</lastmod>
   </url>
   <url>
-    <loc>https://marouaneilidrissi.com/resume.html</loc>
-    <lastmod>2026-03-05T15:56:18.176Z</lastmod>
+    <loc>https://marouaneilidrissi.com/fr/pubs.html</loc>
+    <lastmod>2026-12-08T20:07:42.000Z</lastmod>
   </url>
   <url>
-    <loc>https://marouaneilidrissi.com/talks.html</loc>
-    <lastmod>2026-03-05T16:06:21.671Z</lastmod>
+    <loc>https://marouaneilidrissi.com/fr/software.html</loc>
+    <lastmod>2026-12-08T20:54:12.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://marouaneilidrissi.com/fr/talks.html</loc>
+    <lastmod>2026-12-08T20:07:42.000Z</lastmod>
   </url>
 </urlset>

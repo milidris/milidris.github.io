@@ -1,0 +1,39 @@
+/*-- scss:defaults --*/
+// Palette claire : tes couleurs d'origine (#006666, #99844D, #D4AA3A, #fafafa).
+$primary:        #006666;
+$secondary:      #99844D;
+$gold:           #B8901F;   // #D4AA3A assombri pour rester lisible sur fond clair
+$body-bg:        #fafafa;
+$body-color:     #1f2328;
+$surface:        #ffffff;
+$surface-2:      #f2f4f3;
+$muted:          #5f6b6b;
+$hairline:       #e3e6e4;
+$link-color:     #006666;
+$link-hover:     #008080;
+$code-bg:        #f0f4f4;
+$navbar-bg:      rgba(250, 250, 250, 0.86);
+$navbar-fg:      #1f2328;
+$navbar-hl:      #006666;
+$primary-soft:   #e3f0ef;
+$secondary-soft: #f3eee1;
+
+/*-- scss:rules --*/
+:root {
+  --c-primary: #{$primary};
+  --c-primary-soft: #{$primary-soft};
+  --c-secondary: #{$secondary};
+  --c-secondary-soft: #{$secondary-soft};
+  --c-gold: #{$gold};
+  --c-lang-r: #276DC3;
+  --c-bg: #{$body-bg};
+  --c-fg: #{$body-color};
+  --c-surface: #{$surface};
+  --c-surface-2: #{$surface-2};
+  --c-muted: #{$muted};
+  --c-line: #{$hairline};
+  --c-link: #{$link-color};
+  --c-link-hover: #{$link-hover};
+  --c-code: #{$code-bg};
+  --c-shadow: 0 1px 2px rgba(16, 24, 24, .04), 0 8px 24px rgba(16, 24, 24, .06);
+}
